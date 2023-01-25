@@ -1,5 +1,3 @@
-## Release History
-
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
 ### Version 10.0.5.1
