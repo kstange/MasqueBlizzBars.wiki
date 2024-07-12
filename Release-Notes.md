@@ -1,5 +1,11 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 11.0.0.0
+
+* Updated TOC for Classic Era 1.15.3
+* Updated TOC for Retail 11.0.0 (PTR)
+* Updated TOC for Retail 11.0.2 (beta)
+
 # Version 10.2.7.0
 
 * Updated TOC for Retail 10.2.7
