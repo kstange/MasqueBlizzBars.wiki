@@ -4,6 +4,7 @@ This page contains the full release history for Masque Blizzard Bars from initia
 
 - Updated TOC for Retail 11.1.0 (PTR)
 - Updated TOC for Classic Era 1.15.6
+- Updated TOC for Cataclysm Classic 4.4.2 (PTR)
 - Added ruRU (Russian) translation from ZamestoTV
 
 # Version 11.0.7.0
