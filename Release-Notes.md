@@ -1,5 +1,9 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 11.1.0.2
+
+- Fixed handling of Spell Flyouts in Retail 11.1.0
+
 # Version 11.1.0.1
 
 - Added support for Extra Action Button in Cataclysm Classic
