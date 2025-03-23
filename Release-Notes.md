@@ -2,7 +2,7 @@ This page contains the full release history for Masque Blizzard Bars from initia
 
 # Version 11.1.0.2
 
-- Fixed handling of Spell Flyouts in Retail 11.1.0
+- Fixed handling of Spell Flyouts in Retail
 
 # Version 11.1.0.1
 
