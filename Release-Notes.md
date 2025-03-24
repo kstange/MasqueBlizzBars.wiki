@@ -1,5 +1,11 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 11.1.5.0
+
+- Added support for Cooldown Manager in Retail
+- Updated TOC for Retail 11.1.5 (PTR)
+- Updated TOC for Classic Era 1.15.7 (PTR)
+
 # Version 11.1.0.2
 
 - Fixed handling of Spell Flyouts in Retail
