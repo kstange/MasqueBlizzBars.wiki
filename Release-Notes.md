@@ -1,5 +1,14 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 11.2.0.0
+
+- Updated TOC for Pandaria Classic 5.5.0
+- Updated TOC for Retail 11.2.0 (PTR)
+
+# Version 11.1.7.0
+
+- Updated TOC for Retail 11.1.7
+
 # Version 11.1.5.0
 
 - Added support for Cooldown Manager in Retail
