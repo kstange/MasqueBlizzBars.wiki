@@ -1,5 +1,12 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 12.0.0.0
+
+- Improved overall support for Cooldown Manager in Retail
+  - Added support for coloring debuff types on Tracked Buffs in Retail 12.0.0 (fixes #6)
+  - Split the Cooldown Manager group into Tracked Buffs, Essential Cooldowns, and Utility Cooldowns (fixes #7)
+- Updated TOC for Retail 12.0.1 (Beta)
+
 # Version 11.2.7.0
 
 - Added support for ActionBars 6 - 8 on Burning Crusade Classic
