@@ -1,5 +1,12 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 12.0.0.3
+
+- Fixed an error that sometimes occurred on bars with a variable number of buttons (fixes #18)
+- Fixed the Out of Range indicator extending outside of Cooldown Manager buttons on some skins (fixes #17)
+- Added an error handler for unknown dispel colors; please report them if you see the chat message (fixes multiple Curseforge reports)
+- Added support for the Tracked Bars bar (fixes #12)
+
 # Version 12.0.0.2
 
 - Fixed an error that sometimes occurred with buffs in the pandemic range on the Tracked Buffs bar (fixes #10)
