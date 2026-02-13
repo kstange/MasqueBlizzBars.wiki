@@ -1,5 +1,14 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 12.0.1.1
+
+- Added protection against an error that could occur in the Cooldown Manager (reported on CurseForge)
+
+# Version 12.0.1.0
+
+- Added a workaround for addons that resize Cooldown Manager buttons separately from Edit Mode (fixes #11)
+- Removed a non-functional workaround related to MoveAny (it has had its own Masque support for some time)
+
 # Version 12.0.0.4
 
 - Removed the chat message about dispel colors which introduced a new error; most likely this is caused by target swapping or debuff expiration and not a real problem anyway
@@ -9,7 +18,7 @@ This page contains the full release history for Masque Blizzard Bars from initia
 
 - Fixed an error that sometimes occurred on bars with a variable number of buttons (fixes #18)
 - Fixed the Out of Range indicator extending outside of Cooldown Manager buttons on some skins (fixes #17)
-- Added an error handler for unknown dispel colors; please report them if you see the chat message (fixes multiple Curseforge reports)
+- Added an error handler for unknown dispel colors; please report them if you see the chat message (fixes multiple CurseForge reports)
 - Added support for the Tracked Bars bar (fixes #12)
 
 # Version 12.0.0.2
