@@ -1,5 +1,9 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 12.0.1.2
+
+- Added protection against an error that could occur when another addon updates a Cooldown Manager button in combat
+
 # Version 12.0.1.1
 
 - Added protection against an error that could occur in the Cooldown Manager (reported on CurseForge)
