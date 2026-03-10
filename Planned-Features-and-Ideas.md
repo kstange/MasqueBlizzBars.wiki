@@ -16,7 +16,7 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 
 ## Features Not Under Consideration
 
-- Custom Cooldown Manager bars or buttons created by other addons (you should ask the addon author to directly support Masque)
+- Custom bars or buttons created by other addons (you should ask the addon author to directly support Masque)
 
 ## Submitting Ideas
 
