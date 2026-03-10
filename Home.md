@@ -1,3 +1,7 @@
-# Masque Blizzard Bars Documentation
+# Masque Blizzard Bars Information
 
-There's no documentation here at the moment, other than [[Release Notes]].
+Welcome! Please take a look at the links below for more details about Masque Blizzard Bars:
+
+- [[Release Notes]] - Full history of all releases of this addon
+- [[Known Issues]] - Issues that are known to me, including notes about whether they are fixable
+- [[Planned Features]] - Features I intend to implement eventually
