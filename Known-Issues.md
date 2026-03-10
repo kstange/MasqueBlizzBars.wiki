@@ -1,14 +1,10 @@
 This is a list of known issues for Masque Blizzard Bars including notes for any workarounds or prospects for getting a fix.
 
-## General Known Issues
-
-- There are no known issues at the moment that are on the docket to be fixed
-
-## Limitations due to Blizzard
+## Limitations Due to Blizzard
 
 - Background and slot artwork in Classic may clash with skins, but it is not layered like in Modern WoW so it can't be effectively hidden
 
-## Limitations due to Masque
+## Limitations Due to Masque
 
 - Cooldown Manager alert animations are unsupported and does not follow the shape of the icon
   - There is no support for this animation in Masque or any skins at this time
@@ -30,3 +26,8 @@ This is a list of known issues for Masque Blizzard Bars including notes for any 
   - If supported, disable the skinning functionality in your Cooldown Manager addon
   - Alternatively, disable skinning by Masque Blizzard Bars for Cooldown Manager bars if your Cooldown Manager has skinning enabled
   - Consider asking the addon author to add direct Masque support or automatically disable skinning if Masque Blizzard Bars is loaded
+
+## General Known Issues and Limitations
+
+- There are no known issues or limitations without an external cause at this time
+
