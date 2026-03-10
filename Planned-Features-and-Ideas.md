@@ -7,6 +7,8 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 - External Defensives bar
 - Boss timeline buttons
   - Note that I have not investigated yet how plausible this is
+- Option to completely disable Cooldown Manager functionality at init time to reduce the chance of addon conflicts
+- Option to hide the zone ability and extra action button artwork
 
 ## Long Shots
 
