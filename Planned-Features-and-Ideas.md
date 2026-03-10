@@ -16,7 +16,10 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 
 ## Features Not Under Consideration
 
-- Custom bars or buttons created by other addons (you should ask the addon author to directly support Masque)
+- Bars or buttons created by other addons (you should ask the addon author to directly support Masque)
+- Anything that is not a combat related square button (Masque is not intended for this)
+- Configuration screens or popups, such as Cooldown Manager settings, spellbook, or talents
+- Small icons on complex frames like raid frames or nameplates
 
 ## Submitting Ideas
 
