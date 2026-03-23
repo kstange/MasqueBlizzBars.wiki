@@ -6,7 +6,7 @@ This is a list of known issues for Masque Blizzard Bars including notes for any 
 
 ## Limitations Due to Masque
 
-- Cooldown Manager alert animations are unsupported and does not follow the shape of the icon
+- Cooldown Manager alert animations are unsupported and do not follow the shape of the icon
   - There is no support for this animation in Masque or any skins at this time
 - Tracked Buffs pandemic alert animations are unsupported and do not follow the shape of the icon
   - There is no support for this animation in Masque or any skins at this time
