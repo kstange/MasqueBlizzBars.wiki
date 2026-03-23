@@ -27,7 +27,7 @@ Ideas for inclusion in Masque Blizzard Bars must be related to the appearance of
 
 If you'd like to submit something for consideration for this addon or report a bug, please submit an [Issue](/kstange/MasqueBlizzBars/issues).
 
-If you have ideas related to action bar and ability buttons, please see my other addon [Masque Blizzard Inventory](/kstange/MasqueBlizzInv).  The same caveats apply there.
+If you have ideas related to inventory and equipment buttons, please see my other addon [Masque Blizzard Inventory](/kstange/MasqueBlizzInv).  The same caveats apply there.
 
 Another author is already maintaining support for Blizzard buff buttons worth checking out: [Masque Skinner: Blizz Buffs](/ascott18/Masque-Skinner-Blizz-Buffs).  That addon has seemed unmaintained recently, so I am planning to eventually implement similar functionality.
 
