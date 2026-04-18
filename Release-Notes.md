@@ -1,5 +1,11 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 12.0.5.0
+
+- Added a further protection against combat lockdown protections involving other Cooldown Manager addons
+- Updated TOC for Retail 12.0.5
+- Updated TOC for Pandaria Classic 5.5.4 (PTR)
+
 # Version 12.0.1.2
 
 - Added protection against an error that could occur when another addon updates a Cooldown Manager button in combat
