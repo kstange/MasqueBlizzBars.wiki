@@ -1,5 +1,11 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 12.0.7.1
+
+- Enabled support for Action Bar 6 - 8 in Classic Era 1.15.9
+- Updated TOC for Burning Crusade Classic 2.5.6
+- Updated TOC for Classic Era 1.15.9
+
 # Version 12.0.7.0
 
 - Added koKR (Korean) translation from Elnarfim
