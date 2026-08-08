@@ -3,13 +3,10 @@ This is a list of known issues for Masque Blizzard Bars including notes for any 
 ## Limitations Due to Blizzard
 
 - Background and slot artwork in Classic may clash with skins, but it is not layered like in Modern WoW so it can't be effectively hidden
+- Due to game restrictions Cooldown Manager alert, dispel, and pandemic coloring and animations cannot be skinned and may not match the shape of the icon
 
 ## Limitations Due to Masque
 
-- Cooldown Manager alert animations are unsupported and do not follow the shape of the icon
-  - There is no support for this animation in Masque or any skins at this time
-- Tracked Buffs pandemic alert animations are unsupported and do not follow the shape of the icon
-  - There is no support for this animation in Masque or any skins at this time
 - Cooldown Manager active spell timer swipe is not gold
   - Masque overrides any attempt to set the swipe color, forcing both cooldowns and active timers to appear the same
   - There is no workaround for this available but Masque's author is considering changes
