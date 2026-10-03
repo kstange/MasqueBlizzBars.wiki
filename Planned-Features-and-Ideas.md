@@ -2,6 +2,7 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 
 ## Planned Features
 
+- Forever's Totem bar
 - Buff and Debuff bars
 - Buff icons appearing on player and target frames
 - External Defensives bar
