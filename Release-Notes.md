@@ -1,5 +1,9 @@
 This page contains the full release history for Masque Blizzard Bars from initial release to present.
 
+# Version 12.1.7.0
+
+- Updated TOC for Retail 12.1.7
+
 # Version 12.1.5.0
 
 - Added support for Cooldown Manager bars, Extra Action Button, Zone Ability Buttons, and Spell Flyouts in Forever
