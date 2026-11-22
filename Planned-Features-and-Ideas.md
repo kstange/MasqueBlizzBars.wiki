@@ -3,8 +3,6 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 ## Planned Features
 
 - Forever's Totem bar
-- Buff and Debuff bars
-- Buff icons appearing on player and target frames
 - External Defensives bar
 - Boss timeline buttons
   - Note that I have not investigated yet how plausible this is
@@ -14,6 +12,12 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 ## Long Shots
 
 - Support for custom alert animations on buttons
+
+## Under Consideration
+
+- Support for controller action bar buttons in Forever, but I'm not sure since they are not all the same shape
+- Buff and Debuff bars
+- Buff icons appearing on player and target frames
 
 ## Features Not Under Consideration
 
